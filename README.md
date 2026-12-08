@@ -14,19 +14,20 @@ Two variants:
 
 ## Screenshots
 
-Captured on a MiniLoong Pocket 1 (960×720).
+Captured on a MiniLoong Pocket 1 (960×720). The two variants differ only in the system view artwork;
+the game list and menu are identical.
 
-| Noir: system view | Default: system view |
+| Default: system view | Noir: system view |
 | -- | -- |
-| ![Noir system view](screenshots/noir-snes-system.jpg) | ![Default system view](screenshots/default-neogeo-system.jpg) |
+| ![Default system view](screenshots/default-neogeo-system.jpg) | ![Noir system view](screenshots/noir-snes-system.jpg) |
 
-| Noir: game list with media | Noir: Last Played collection |
+| Noir: Last Played collection | Game list with media |
 | -- | -- |
-| ![Noir game list](screenshots/noir-gamelist.jpg) | ![Noir Last Played](screenshots/noir-lastplayed-system.jpg) |
+| ![Noir Last Played](screenshots/noir-lastplayed-system.jpg) | ![Game list](screenshots/gamelist.jpg) |
 
-| Noir: main menu |
+| Main menu |
 | -- |
-| ![Noir main menu](screenshots/noir-menu.jpg) |
+| ![Main menu](screenshots/menu.jpg) |
 
 ## Install
 
