@@ -1,7 +1,8 @@
 # Art Book Next for dArkOS
 
 A port of [Art Book Next](https://github.com/anthonycaccese/art-book-next-es) (by Anthony Caccese) to
-**dArkOS** (EmulationStation-fcamod), made for the **MiniLoong Pocket 1** (960×720, 4:3).
+**dArkOS** (EmulationStation-fcamod). Tested on the **MiniLoong Pocket 1** (960×720); designed for any
+**4:3** dArkOS device.
 See [NOTICE.md](NOTICE.md) for attribution and license (CC BY-NC-SA 4.0).
 
 Two variants:
@@ -30,7 +31,12 @@ the ES defaults (colored to match). Collections (All Games, Favorites, Last Play
 - No release-date, rating or play-count row in the game list.
 - The help bar is hidden, because its prompts are decided by ES, not the theme.
 - English only.
-- Only tested on the MiniLoong Pocket 1 running dArkOS. Other screens/aspect ratios are untested.
+- Only tested on the MiniLoong Pocket 1 running dArkOS. The layout uses screen-relative positions, so other
+  4:3 screens should look the same, but they are untested. 16:9, 3:2 and square screens are not supported.
+- The system list (`systems.txt`) comes from the MiniLoong's dArkOS build; a system missing from it gets
+  no artwork or logo until it is added.
+
+Tried it on another device? Please open an issue with the device, screen resolution and a screenshot.
 
 ## Build
 
