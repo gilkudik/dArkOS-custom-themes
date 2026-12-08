@@ -1,0 +1,16 @@
+alg|American Laser Games
+dragon32|Dragon 32/64
+e128|Enterprise 64/128
+love2d|Love2d
+microvision|Microvision
+msdos|DOS
+onscripter|ONScripter
+piece|P/ECE
+pokemonmini|Pokemon Mini
+puzzlescript|PuzzleScript
+retroarch|Retroarch
+tigerlcd|Tiger LCD
+tvc|TV-Computer
+vhs|Movies
+wolf|Wolfenstein
+zeebo|Zeebo

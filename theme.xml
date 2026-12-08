@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Art Book Next - dArkOS / EmulationStation-fcamod port
+Original theme: Art Book Next (Batocera ES Edition) by Anthony Caccese
+https://github.com/anthonycaccese/art-book-next-es   license: CC-BY-NC-SA 4.0
+Modified: re-written in the classic ES theme format for EmulationStation-fcamod.
+Fixed configuration: 4:3 (MiniLoong Pocket 1, 960x720), default colors/fonts.
+-->
+<theme defaultTransition="instant">
+	<formatVersion>7</formatVersion>
+
+	<!-- The help bar is hidden (pushed off-screen): its prompts are ES-defined and not all apply to dArkOS -->
+	<view name="system,basic,detailed">
+		<helpsystem name="help">
+			<origin>-9 1</origin>
+		</helpsystem>
+	</view>
+
+	<view name="screen">
+		<text name="clock">
+			<origin>1 0.5</origin>
+			<pos>0.984 0.03</pos>
+			<size>0.2 0.045</size>
+			<color>eeeeee</color>
+			<fontPath>./_inc/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.0333</fontSize>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<zIndex>200</zIndex>
+		</text>
+		<batteryIndicator name="batteryIndicator">
+			<color>eeeeee</color>
+		</batteryIndicator>
+	</view>
+
+	<view name="system">
+		<image name="background" extra="true">
+			<pos>0 0</pos>
+			<size>1 1</size>
+			<path>./_inc/images/space.png</path>
+			<tile>true</tile>
+			<color>000000</color>
+			<zIndex>0</zIndex>
+		</image>
+		<carousel name="systemcarousel">
+			<type>horizontal</type>
+			<pos>0 0</pos>
+			<size>1 1</size>
+			<origin>0 0</origin>
+			<color>00000000</color>
+			<logoScale>1</logoScale>
+			<logoSize>1.025 1.025</logoSize>
+			<maxLogoCount>4</maxLogoCount>
+			<scrollSound>./_inc/sounds/scroll.wav</scrollSound>
+			<zIndex>1</zIndex>
+		</carousel>
+		<image name="logo">
+			<path>./_inc/systems/artwork/${system.theme}.png</path>
+			<color>ffffffdd</color>
+			<saturation>1</saturation>
+		</image>
+		<text name="systemInfo,logoText">
+			<visible>false</visible>
+			<color>00000000</color>
+		</text>
+		<image name="system-logo" extra="true">
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<maxSize>0.6 0.4</maxSize>
+			<path>./_inc/systems/logos/${system.theme}.svg</path>
+			<color>ffffff</color>
+			<zIndex>2</zIndex>
+		</image>
+	</view>
+
+	<view name="basic,detailed">
+		<image name="background" extra="true">
+			<pos>0 0</pos>
+			<size>1 1</size>
+			<path>./_inc/images/space.png</path>
+			<tile>true</tile>
+			<color>222222</color>
+			<zIndex>0</zIndex>
+		</image>
+		<image name="gamelist-background" extra="true">
+			<origin>0 0</origin>
+			<pos>0 0</pos>
+			<path>./_inc/images/space.png</path>
+			<tile>true</tile>
+			<color>111111</color>
+			<zIndex>4</zIndex>
+		</image>
+		<image name="logo">
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.13020833</pos>
+			<maxSize>0.359375 0.10416667</maxSize>
+			<path>./_inc/systems/logos/${system.theme}.svg</path>
+			<color>ffffffaa</color>
+			<zIndex>5</zIndex>
+		</image>
+		<text name="logoText">
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.13020833</pos>
+			<size>0.359375 0.10416667</size>
+			<fontPath>./_inc/fonts/ChangaOne-Italic.ttf</fontPath>
+			<fontSize>0.05</fontSize>
+			<forceUppercase>true</forceUppercase>
+			<alignment>center</alignment>
+			<color>ffffffaa</color>
+			<zIndex>5</zIndex>
+		</text>
+		<textlist name="gamelist">
+			<origin>0 0</origin>
+			<pos>0.046875 0.25520833</pos>
+			<size>0.890625 0.57083333</size>
+			<fontPath>./_inc/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.0375</fontSize>
+			<lineSpacing>1.85</lineSpacing>
+			<alignment>center</alignment>
+			<horizontalMargin>0</horizontalMargin>
+			<selectorColor>00000000</selectorColor>
+			<selectedColor>ffffff</selectedColor>
+			<primaryColor>ffffff33</primaryColor>
+			<secondaryColor>ffffff33</secondaryColor>
+			<scrollSound>./_inc/sounds/scroll.wav</scrollSound>
+			<zIndex>5</zIndex>
+		</textlist>
+	</view>
+
+	<view name="basic">
+		<image name="gamelist-background" extra="true">
+			<size>1 1</size>
+		</image>
+	</view>
+
+	<view name="detailed">
+		<image name="gamelist-background" extra="true">
+			<size>0.5 1</size>
+		</image>
+		<image name="logo">
+			<pos>0.25 0.13020833</pos>
+		</image>
+		<text name="logoText">
+			<pos>0.25 0.13020833</pos>
+		</text>
+		<textlist name="gamelist">
+			<size>0.390625 0.57083333</size>
+			<alignment>left</alignment>
+		</textlist>
+		<video name="md_video">
+			<origin>0.5 0.5</origin>
+			<pos>0.75 0.2917</pos>
+			<maxSize>0.40625 0.4583</maxSize>
+			<delay>2</delay>
+			<effect>none</effect>
+			<showSnapshotNoVideo>true</showSnapshotNoVideo>
+			<showSnapshotDelay>true</showSnapshotDelay>
+			<zIndex>5</zIndex>
+		</video>
+		<image name="md_image">
+			<origin>0.5 0.5</origin>
+			<pos>0.75 0.2917</pos>
+			<maxSize>0.40625 0.4583</maxSize>
+			<roundCorners>0.02</roundCorners>
+			<zIndex>3</zIndex>
+		</image>
+		<text name="md_description">
+			<origin>0 0</origin>
+			<pos>0.55078125 0.58125</pos>
+			<size>0.3984375 0.25</size>
+			<fontPath>./_inc/fonts/Roboto-Regular.ttf</fontPath>
+			<fontSize>0.04166667</fontSize>
+			<lineSpacing>1.21</lineSpacing>
+			<color>ffffffee</color>
+			<alignment>left</alignment>
+			<zIndex>5</zIndex>
+		</text>
+		<text name="md_name,md_lbl_rating,md_lbl_releasedate,md_lbl_developer,md_developer,md_lbl_publisher,md_publisher,md_lbl_genre,md_genre,md_lbl_players,md_players,md_lbl_lastplayed,md_lbl_playcount,md_playcount">
+			<visible>false</visible>
+		</text>
+		<datetime name="md_releasedate,md_lastplayed">
+			<visible>false</visible>
+		</datetime>
+		<rating name="md_rating">
+			<visible>false</visible>
+		</rating>
+		<image name="md_marquee,md_thumbnail">
+			<visible>false</visible>
+		</image>
+	</view>
+
+	<view name="menu">
+		<menuText name="menutitle">
+			<fontPath>./_inc/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.02916667</fontSize>
+			<color>ffffff</color>
+		</menuText>
+		<menuText name="menufooter">
+			<fontPath>./_inc/fonts/Roboto-Light.ttf</fontPath>
+			<fontSize>0.025</fontSize>
+			<color>ffffff77</color>
+		</menuText>
+		<menuText name="menutext">
+			<fontPath>./_inc/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.03333333</fontSize>
+			<color>ffffff77</color>
+			<separatorColor>00000000</separatorColor>
+			<selectedColor>ffffff</selectedColor>
+			<selectorColor>444444</selectorColor>
+		</menuText>
+		<menuTextSmall name="menutextsmall">
+			<fontPath>./_inc/fonts/Roboto-Bold.ttf</fontPath>
+			<fontSize>0.025</fontSize>
+			<color>ffffff77</color>
+		</menuTextSmall>
+		<menuTextEdit name="menutextedit">
+			<inactive>./_inc/images/menu-textinput.png</inactive>
+			<active>./_inc/images/menu-textinput-active.png</active>
+		</menuTextEdit>
+		<menuBackground name="menubg">
+			<color>111111</color>
+			<cornerSize>20 20</cornerSize>
+		</menuBackground>
+		<menuIcons name="menuicons">
+			<iconSystem>./_inc/images/menu-icon-system.svg</iconSystem>
+			<iconUpdates>./_inc/images/menu-icon-update.svg</iconUpdates>
+			<iconControllers>./_inc/images/menu-icon-controller.svg</iconControllers>
+			<iconGames>./_inc/images/menu-icon-games.svg</iconGames>
+			<iconUI>./_inc/images/menu-icon-ui.svg</iconUI>
+			<iconSound>./_inc/images/menu-icon-sound.svg</iconSound>
+			<iconNetwork>./_inc/images/menu-icon-network.svg</iconNetwork>
+			<iconScraper>./_inc/images/menu-icon-scraper.svg</iconScraper>
+			<iconAdvanced>./_inc/images/menu-icon-advanced.svg</iconAdvanced>
+			<iconQuit>./_inc/images/menu-icon-quit.svg</iconQuit>
+			<iconRetroachievements>./_inc/images/menu-icon-achievements.svg</iconRetroachievements>
+			<iconKodi>./_inc/images/menu-icon-kodi.svg</iconKodi>
+			<iconRestart>./_inc/images/menu-icon-restart.svg</iconRestart>
+			<iconShutdown>./_inc/images/menu-icon-shutdown.svg</iconShutdown>
+			<iconFastShutdown>./_inc/images/menu-icon-shutdown.svg</iconFastShutdown>
+		</menuIcons>
+	</view>
+</theme>
