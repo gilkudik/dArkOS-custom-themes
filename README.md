@@ -12,6 +12,22 @@ Two variants:
 | `es-theme-art-book-next-es` | Default |
 | `es-theme-art-book-next-es-noir` | Noir |
 
+## Screenshots
+
+Captured on a MiniLoong Pocket 1 (960×720).
+
+| Noir: system view | Default: system view |
+| -- | -- |
+| ![Noir system view](screenshots/noir-snes-system.jpg) | ![Default system view](screenshots/default-neogeo-system.jpg) |
+
+| Noir: game list with media | Noir: Last Played collection |
+| -- | -- |
+| ![Noir game list](screenshots/noir-gamelist.jpg) | ![Noir Last Played](screenshots/noir-lastplayed-system.jpg) |
+
+| Noir: main menu |
+| -- |
+| ![Noir main menu](screenshots/noir-menu.jpg) |
+
 ## Install
 
 1. Download the zips from the Releases page (or build them, below).
